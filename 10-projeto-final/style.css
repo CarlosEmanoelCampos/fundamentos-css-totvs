@@ -6,7 +6,7 @@
     --text-main: #2d3436;
     --white: #ffffff;
     --spacing-lg: 4rem;
-    --transition: .4s liner;
+    --transition: .4s linear;
 }
 
 *{
@@ -42,7 +42,7 @@ body{
     color: var(--text-main);
     margin: 0 .2rem;
     font-weight: bold;
-    transition: var(--transition) liner;
+   transition: var(--transition);
 }
 
 .nav-links a:hover{
