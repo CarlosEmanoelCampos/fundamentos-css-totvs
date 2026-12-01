@@ -11,6 +11,8 @@ Cada caixa é formada por quatro partes:
 2. **Padding (Preenchimento):** espaço interno entre o conteúdo e a borda.
 3. **Border (Borda):** contorno ao redor do conteúdo e do padding.
 4. **Margin (Margem):** espaço externo entre um elemento e outros elementos.
+ 
+ ![Infográfico explicativo do Box Model](./Infográfico%20CSS_%20Modelo%20de%20Caixa.png)
 
 ## 📐 Entendendo na prática
 
